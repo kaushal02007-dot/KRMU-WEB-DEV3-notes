@@ -1,0 +1,5 @@
+.env
+node_modules 
+
+//env file k saAMNE SE u HT GYA KYOKI ENV .GITIGNORE MI DAAL DI ESS SE YE HUA H ki ab .env and node module push nhi hoga github pr
+//.gitignore ...ignore krva dega 
